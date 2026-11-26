@@ -376,4 +376,4 @@ sudo mv images_basic images
 
 <!-- 다운로드 링크: 이미지를 새로 올리면 아래 주소만 바꾸면 됩니다. -->
 [drive-basic]: https://drive.google.com/file/d/1hRFOESqsSLWrAem05-u29LQXz0JkeL5_/view?usp=drive_link
-[drive-blockcoding]: https://drive.google.com/ "블록 코딩 버전 링크 준비 중"
+[drive-blockcoding]: https://drive.google.com/file/d/1-UFaD-_j4MSomaRbQkjWVXrQt6DliB60/view?usp=drive_link
